@@ -66,20 +66,6 @@
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alexgamingdev&show_icons=true&hide_border=true&bg_color=000000&title_color=1E90C4&icon_color=92F507&text_color=FFFFFF" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexgamingdev&layout=compact&hide_border=true&bg_color=000000&title_color=1E90C4&text_color=FFFFFF" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=alexgamingdev&hide_border=true&background=000000&ring=1E90C4&fire=92F507&currStreakLabel=1E90C4&sideLabels=9A9C9A&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9A9C9A" alt="GitHub Streak" />
-
-</div>
-
----
 
 ## Collaboration and Repository Guidelines
 
